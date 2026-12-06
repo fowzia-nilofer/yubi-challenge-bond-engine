@@ -1,7 +1,11 @@
 # Submission Header: Problem 1 - High-Precision Bond Pricing Engine
+
 Candidate Name: Fowzia Nilofer
-Institution & Roll Identifier: Vellore Institute of Technology, Chennai & 23BCE5127
-GitHub Repository Link: 
+
+Institution & Roll Identifier: Vellore Institute of Technology, Chennai | 23BCE5127
+
+GitHub Repository Link: https://github.com/fowzia-nilofer/yubi-challenge-bond-engine
+
 Target Commit Hash: [see note sent to coordinator]
 
 ## 1. Problem Definition
@@ -42,16 +46,16 @@ Tested invariants:
 The first four are checked on 300 seeded random bonds. Edge cases: month-end schedules, 30/360 month ends, amortisation, step-ups, calls, invalid term sheets, settlement outside the bond's life, impossible prices, NaN and infinity. The engine is single threaded.
 
 ## 6. Empirical Benchmarks
-Python 3.13.18, Linux x86_64, 2 CPUs, single thread, 5,000 calls each, semi-annual bond.
+Python 3.12.10, Windows AMD64, Intel Core i3-7020U @ 2.30GHz (2 cores), single thread, 5,000 calls each, semi-annual bond, run in a quiet session.
 
 | Operation | p50 | p99 |
 |---|---|---|
-| Price, 5 years | 22 us | 49 us |
-| Yield, 5 years | 40 us | 100 us |
-| Price, 30 years | 111 us | 146 us |
-| Yield, 30 years | 160 us | 195 us |
+| Price, 5 years | 249 us | 2,719 us |
+| Yield, 5 years | 173 us | 433 us |
+| Price, 30 years | 705 us | 1,753 us |
+| Yield, 30 years | 1,105 us | 3,009 us |
 
-Timings vary by machine. Market and demand data are synthetic, so the demand fit shows the method, not real investor behaviour.
+p99 values on Windows are noisy because the operating system interrupts the process. Market and demand data are synthetic, so the demand fit shows the method, not real investor behaviour.
 
 ## 7. Trade-offs and Scalability Limits
 Limitations:
