@@ -1,0 +1,11 @@
+[
+ {"isin": "SAMPLE01", "issue": "2024-03-15", "maturity": "2031-03-15", "coupon": 0.082, "rating": "AA"},
+ {"isin": "SAMPLE02", "issue": "2025-06-30", "maturity": "2030-06-30", "coupon": 0.091, "frequency": 4, "day_count": "ACT/365F", "rating": "A",
+  "amortisation": [["2028-06-30", 0.25], ["2029-06-30", 0.25]]},
+ {"isin": "SAMPLE03", "issue": "2023-01-10", "maturity": "2029-01-10", "coupon": 0.075, "frequency": 1, "day_count": "ACT/ACT", "rating": "BBB",
+  "step_coupons": [["2027-01-10", 0.085]]},
+ {"isin": "SAMPLE04", "issue": "2025-01-01", "maturity": "2032-01-01", "coupon": 0.0, "frequency": 0, "rating": "AAA"},
+ {"isin": "SAMPLE05", "issue": "2024-08-31", "maturity": "2034-08-31", "coupon": 0.095, "rating": "A",
+  "calls": [["2029-08-31", 101.0]]},
+ {"isin": "BADSHEET", "issue": "2030-01-01", "maturity": "2029-01-01", "coupon": 0.08}
+]
